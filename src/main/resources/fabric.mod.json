@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "bevanilla",
+	"version": "${version}",
+	"name": "Be Vanilla!",
+	"description": "A simple client-side mod designed to enhance your Vanilla Minecraft experience.",
+	"authors": [
+		"TacoVN"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/bevanilla",
+		"sources": "https://github.com/TacoVN/Be-Vanilla",
+		"issues": "https://github.com/TacoVN/Be-Vanilla/issues"
+	},
+	"license": "All Rights Reserved",
+	"icon": "assets/bevanilla/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.bevanilla.BeVanillaClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "bevanilla.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25"
+	}
+}

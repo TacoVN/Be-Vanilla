@@ -1,0 +1,48 @@
+{
+	"required": true,
+	"package": "com.bevanilla.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AbstractContainerScreenMixin",
+		"AbstractContainerWidgetMixin",
+		"AbstractRecipeBookScreenMixin",
+		"AbstractSelectionListMixin",
+		"AbstractSliderButtonMixin",
+		"AbstractWidgetMixin",
+		"AnvilScreenMixin",
+		"ClientLevelMixin",
+		"ConsumableMixin",
+		"ControlsScreenMixin",
+		"CreativeModeInventoryScreenMixin",
+		"CreditsAndAttributionScreenMixin",
+		"EditBoxMixin",
+		"EntityHitboxDebugRendererMixin",
+		"FirstPersonHandsAndItemsRendererMixin",
+		"FogRendererMixin",
+		"GuiMixin",
+		"HudMixin",
+		"ItemDisplayWidgetMixin",
+		"KeyboardHandlerMixin",
+		"LivingEntityMixin",
+		"LocalPlayerMixin",
+		"MerchantScreenMixin",
+		"MerchantTradeOfferButtonMixin",
+		"MouseHandlerMixin",
+		"OptionsMixin",
+		"RealmsNotificationMessageEntryMixin",
+		"RecipeBookComponentMixin",
+		"RecipeButtonMixin",
+		"ScreenEffectRendererMixin",
+		"ScreenMixin",
+		"SlotWidgetMixin",
+		"SuspiciousStewEffectsMixin",
+		"TabNavigationBarMixin",
+		"WidgetTooltipHolderMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
